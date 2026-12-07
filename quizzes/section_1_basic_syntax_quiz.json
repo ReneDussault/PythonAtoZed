@@ -13,7 +13,7 @@
         "/* This is a comment */"
       ],
       "correct_answer": 1,
-      "explanation": "In python, comments are created using the hash symbol (#) or for a multiline comment, triple quotes (\"\"\" or ''')."
+      "explanation": "Python comments start with #. For a comment that spans multiple lines, start each line with #. Triple quotes create a string, not a comment."
     },
     {
       "id": 2,
@@ -69,16 +69,16 @@
     },
     {
       "id": 6,
-      "question": "What is the correct syntax for a multiline comment (docstring)?",
+      "question": "Which option shows the conventional syntax for a Python docstring?",
       "code": null,
       "options": [
-        "<!-- comment -->",
-        "### comment ###",
-        "// comment //",
-        "\"\"\"comment\"\"\""
+        "<!-- This module contains utility functions. -->",
+        "### This module contains utility functions. ###",
+        "// This module contains utility functions. //",
+        "\"\"\"This module contains utility functions.\"\"\""
       ],
       "correct_answer": 3,
-      "explanation": "In Python, multiline comments or docstrings are enclosed in triple quotes (\"\"\" or '''). This is often used for documentation purposes."
+      "explanation": "A docstring is a string used to document a module, class, or function. It is conventionally written with triple quotes and is not a comment."
     },
     {
       "id": 7,
@@ -221,7 +221,7 @@
         ""
       ],
       "correct_answer": 1,
-      "explanation": "In python, using numbers at the beginning of variable names is not allowed. Variable names must start with a letter (a-z, A-Z) or an underscore (_). They can contain letters, numbers, and underscores, but cannot start with a number."
+      "explanation": "In python, using numbers at the beginning of variable names is not allowed. Variable names must start with a letter (a-z, A-Z) or an underscore (_) (and some unicode letters). They can contain letters, numbers, and underscores, but cannot start with a number."
     },
     {
       "id": 18,
@@ -260,7 +260,7 @@
         ""
       ],
       "correct_answer": 0,
-      "explanation": "It can also be used with strings and lists. For example, `x += 1` adds 1 to `x`, while `s += 'a'` appends 'a' to the string `s`, and `lst += [4]` appends 4 to the list `lst`. The `+=` operator modifies the object in place, which can be more efficient than creating a new object."
+      "explanation": "It can also be used with strings and lists. For example, `x += 1` adds 1 to `x`, while `s += 'a'` appends 'a' to the string `s`, and `lst += [4]` appends 4 to the list `lst`."
     },
     {
       "id": 21,
