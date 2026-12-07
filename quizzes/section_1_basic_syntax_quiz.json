@@ -1,415 +1,396 @@
 {
-  "quiz_title": "Section 1: Basic Syntax Quiz",
-  "time_limit": "25 minutes",
-  "total_points": 35,
-  "sections": [
+  "title": "Section 1: Basic Syntax Quiz",
+  "description": "Comprehensive quiz covering section 1: basic syntax",
+  "questions": [
     {
-      "section_name": "Multiple Choice Questions",
-      "points": 15,
-      "questions": [
-        {
-          "id": 1,
-          "question": "Which of the following is the correct way to create a comment in Python?",
-          "code": null,
-          "options": {
-            "a": "<!-- This is a comment -->",
-            "b": "# This is a comment",
-            "c": "// This is a comment",
-            "d": "/* This is a comment */"
-          },
-          "correct_answer": "b",
-          "explanation": "In python, comments are created using the hash symbol (#) or for a multiline comment, triple quotes (\"\"\" or ''')."
-        },
-        {
-          "id": 2,
-          "question": "What will be the output of: `print(10 // 3)`?",
-          "code": null,
-          "options": {
-            "a": "4",
-            "b": "3",
-            "c": "3.33",
-            "d": "3.0"
-          },
-          "correct_answer": "b",
-          "explanation": "Floor division (//) returns the largest integer less than or equal to the division result, which is 3."
-        },
-        {
-          "id": 3,
-          "question": "Which operator is used for exponentiation in Python?",
-          "code": null,
-          "options": {
-            "a": "exp",
-            "b": "^",
-            "c": "pow",
-            "d": "**"
-          },
-          "correct_answer": "d",
-          "explanation": "In python, exponentiation is done using the double asterisk (**) operator."
-        },
-        {
-          "id": 4,
-          "question": "What is the correct way to check if two values are equal?",
-          "code": null,
-          "options": {
-            "a": "!=",
-            "b": "=",
-            "c": "==",
-            "d": "is"
-          },
-          "correct_answer": "c",
-          "explanation": "In python, the comparison operator for equality is '=='. The single equals sign '=' is used for assignment."
-        },
-        {
-          "id": 5,
-          "question": "Which of the following is NOT a valid Python variable name?",
-          "code": null,
-          "options": {
-            "a": "_variable",
-            "b": "2variable",
-            "c": "variable2",
-            "d": "my_variable"
-          },
-          "correct_answer": "b",
-          "explanation": "Variable names in Python cannot start with a number. They can contain letters, numbers, and underscores, but must not begin with a digit."
-        },
-        {
-          "id": 6,
-          "question": "What is the correct syntax for a multiline comment (docstring)?",
-          "code": null,
-          "options": {
-            "a": "<!-- comment -->",
-            "b": "### comment ###",
-            "c": "// comment //",
-            "d": "\"\"\"comment\"\"\""
-          },
-          "correct_answer": "d",
-          "explanation": "In Python, multiline comments or docstrings are enclosed in triple quotes (\"\"\" or '''). This is often used for documentation purposes."
-        },
-        {
-          "id": 7,
-          "question": "Which data type would 3.14 be in Python?",
-          "code": null,
-          "options": {
-            "a": "str",
-            "b": "float",
-            "c": "int",
-            "d": "bool"
-          },
-          "correct_answer": "b",
-          "explanation": "'3.14' is a floating-point number, which is represented as a float in Python. Integers are whole numbers without a decimal point, while strings are enclosed in quotes."
-        },
-        {
-          "id": 8,
-          "question": "What will `type(42)` return?",
-          "code": null,
-          "options": {
-            "a": "<class 'float'>",
-            "b": "42",
-            "c": "<class 'int'>",
-            "d": "<class 'str'>"
-          },
-          "correct_answer": "c",
-          "explanation": "`type(42)` returns `<class 'int'>` because 42 is an integer in Python. The `type()` function returns the type of the object passed to it."
-        },
-        {
-          "id": 9,
-          "question": "Which assignment operator would you use to add 5 to a variable x?",
-          "code": null,
-          "options": {
-            "a": "x = 5",
-            "b": "x == 5",
-            "c": "x += 5",
-            "d": "x -= 5"
-          },
-          "correct_answer": "c",
-          "explanation": "The `+=` operator adds the right operand to the left operand and assigns the result to the left operand. So `x += 5` is equivalent to `x = x + 5`."
-        },
-        {
-          "id": 10,
-          "question": "What is the result of '5' + '3' in Python?",
-          "code": null,
-          "options": {
-            "a": "'53'",
-            "b": "Error",
-            "c": "8",
-            "d": "53"
-          },
-          "correct_answer": "a",
-          "explanation": "In Python, when you use the `+` operator with strings, it concatenates them. So '5' + '3' results in '53'. If you want to add numbers, you need to convert them to integers or floats first."
-        }
-      ]
+      "id": 1,
+      "question": "Which of the following is the correct way to create a comment in Python?",
+      "code": null,
+      "options": [
+        "<!-- This is a comment -->",
+        "# This is a comment",
+        "// This is a comment",
+        "/* This is a comment */"
+      ],
+      "correct_answer": 1,
+      "explanation": "In python, comments are created using the hash symbol (#) or for a multiline comment, triple quotes (\"\"\" or ''')."
     },
     {
-      "section_name": "True/False Questions",
-      "points": 10,
-      "questions": [
-        {
-          "id": 11,
-          "question": "Python is case-sensitive. (T/F)",
-          "code": null,
-          "options": {
-            "a": "False",
-            "b": "True",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "b",
-          "explanation": "In python, variable names and keywords are case-sensitive. For example, `Variable` and `variable` would be considered different identifiers."
-        },
-        {
-          "id": 12,
-          "question": "The `print()` function automatically adds a space between multiple arguments. (T/F)",
-          "code": null,
-          "options": {
-            "a": "False",
-            "b": "True",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "b",
-          "explanation": "The `print(*objects, sep=' ', end='\n', ...)` function in Python adds a space between multiple arguments by default. You can change this behavior using the `sep` parameter."
-        },
-        {
-          "id": 13,
-          "question": "5.0 and 5 are the same data type in Python. (T/F)",
-          "code": null,
-          "options": {
-            "a": "True",
-            "b": "False",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "b",
-          "explanation": "One is a float (5.0) and the other is an integer (5). They are different data types in Python. The float type can represent decimal numbers, while the int type represents whole numbers."
-        },
-        {
-          "id": 14,
-          "question": "You can use single or double quotes to create strings in Python. (T/F)",
-          "code": null,
-          "options": {
-            "a": "False",
-            "b": "True",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "b",
-          "explanation": "Both single quotes (' ') and double quotes (\" \") can be used to create strings in Python. They are interchangeable, allowing for flexibility in string creation."
-        },
-        {
-          "id": 15,
-          "question": "Indentation is optional in Python. (T/F)",
-          "code": null,
-          "options": {
-            "a": "True",
-            "b": "False",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "b",
-          "explanation": "Indentation is not optional in Python. It is used to define code blocks, such as those for functions, loops, and conditionals. Incorrect indentation will lead to syntax errors."
-        },
-        {
-          "id": 16,
-          "question": "Python uses curly braces {} to define code blocks. (T/F)",
-          "code": null,
-          "options": {
-            "a": "True",
-            "b": "False",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "b",
-          "explanation": "In python, indentation is used to define code blocks, not curly braces. Curly braces are used for sets, dictionaries and in f-strings for formatting."
-        },
-        {
-          "id": 17,
-          "question": "Variable names can start with numbers in Python. (T/F)",
-          "code": null,
-          "options": {
-            "a": "True",
-            "b": "False",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "b",
-          "explanation": "In python, using numbers at the beginning of variable names is not allowed. Variable names must start with a letter (a-z, A-Z) or an underscore (_). They can contain letters, numbers, and underscores, but cannot start with a number."
-        },
-        {
-          "id": 18,
-          "question": "The `help()` function can be used to get documentation about Python objects. (T/F)",
-          "code": null,
-          "options": {
-            "a": "False",
-            "b": "True",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "b",
-          "explanation": "The `help()` function in Python provides access to the documentation of modules, functions, classes, and other objects. It is a built-in function that can be very useful for understanding how to use different parts of Python."
-        },
-        {
-          "id": 19,
-          "question": "Python is a dynamically typed language. (T/F)",
-          "code": null,
-          "options": {
-            "a": "True",
-            "b": "False",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "a",
-          "explanation": "In python, types are determined at runtime, meaning you do not need to declare the type of a variable when you create it. This allows for more flexibility but can also lead to runtime errors if types are not handled correctly. Type hinting is available in Python 3.5 and later, but it is optional and does not enforce type checking at runtime."
-        },
-        {
-          "id": 20,
-          "question": "The `+=` operator can only be used with numbers. (T/F)",
-          "code": null,
-          "options": {
-            "a": "False",
-            "b": "True",
-            "c": "",
-            "d": ""
-          },
-          "correct_answer": "a",
-          "explanation": "It can also be used with strings and lists. For example, `x += 1` adds 1 to `x`, while `s += 'a'` appends 'a' to the string `s`, and `lst += [4]` appends 4 to the list `lst`. The `+=` operator modifies the object in place, which can be more efficient than creating a new object."
-        }
-      ]
+      "id": 2,
+      "question": "What will be the output of: `print(10 // 3)`?",
+      "code": null,
+      "options": [
+        "4",
+        "3",
+        "3.33",
+        "3.0"
+      ],
+      "correct_answer": 1,
+      "explanation": "Floor division (//) returns the largest integer less than or equal to the division result, which is 3."
     },
     {
-      "section_name": "Code Output Questions",
-      "points": 10,
-      "questions": [
-        {
-          "id": 21,
-          "question": "What will this code output?",
-          "code": "x = 5\ny = 2\nprint(x % y)",
-          "options": {
-            "a": "2.5",
-            "b": "2",
-            "c": "1",
-            "d": "0"
-          },
-          "correct_answer": "c",
-          "explanation": "1"
-        },
-        {
-          "id": 22,
-          "question": "What will this code output?",
-          "code": "name = \"Python\"\nprint(f\"Hello, {name}!\")",
-          "options": {
-            "a": "Hello, {name}!",
-            "b": "Hello, Python!",
-            "c": "Error",
-            "d": "Hello, name!"
-          },
-          "correct_answer": "b",
-          "explanation": "Using an f-string, the variable `name` is evaluated and replaced with its value, resulting in 'Hello, Python!'."
-        },
-        {
-          "id": 23,
-          "question": "What will this code output?",
-          "code": "result = (5 > 3) and (2 < 1)\nprint(result)",
-          "options": {
-            "a": "False",
-            "b": "Error",
-            "c": "None",
-            "d": "True"
-          },
-          "correct_answer": "a",
-          "explanation": "Evaluating the expression `(5 > 3)` returns `True`, but `(2 < 1)` returns `False`. The `and` operator requires both conditions to be `True` for the result to be `True`, so the final result is `False`."
-        },
-        {
-          "id": 24,
-          "question": "What will this code output?",
-          "code": "x = 10\nx += 5\nprint(x)",
-          "options": {
-            "a": "15",
-            "b": "Error",
-            "c": "10",
-            "d": "5"
-          },
-          "correct_answer": "a",
-          "explanation": "The `+=` operator adds the right operand to the left operand and assigns the result to the left operand. So `x += 5` is equivalent to `x = x + 5`."
-        },
-        {
-          "id": 25,
-          "question": "What will this code output?",
-          "code": "print(\"Hello\", \"World\", sep=\"-\")",
-          "options": {
-            "a": "Hello - World",
-            "b": "HelloWorld",
-            "c": "Hello-World",
-            "d": "Hello World"
-          },
-          "correct_answer": "c",
-          "explanation": "Modifying the `sep` parameter in the `print()` function changes the separator between multiple arguments. By default, it is a space, but here it is set to a hyphen ('-'). Therefore, the output will be 'Hello-World'."
-        },
-        {
-          "id": 26,
-          "question": "What will this code output?",
-          "code": "a = 3\nb = 2\nprint(a ** b)",
-          "options": {
-            "a": "6",
-            "b": "9",
-            "c": "5",
-            "d": "8"
-          },
-          "correct_answer": "b",
-          "explanation": "The `**` operator is used for exponentiation in Python. So `3 ** 2` means 3 raised to the power of 2, which equals 9."
-        },
-        {
-          "id": 27,
-          "question": "What will this code output?",
-          "code": "text = \"Python\"\nprint(text[0])",
-          "options": {
-            "a": "P",
-            "b": "Error",
-            "c": "y",
-            "d": "0"
-          },
-          "correct_answer": "a",
-          "explanation": "The first character of the string 'Python' is 'P'. In Python, string indexing starts at 0, so `text[0]` accesses the first character."
-        },
-        {
-          "id": 28,
-          "question": "What will this code output?",
-          "code": "x = True\ny = False\nprint(x and y)",
-          "options": {
-            "a": "True",
-            "b": "Error",
-            "c": "None",
-            "d": "False"
-          },
-          "correct_answer": "d",
-          "explanation": "The comparison operator and returns `True` only if both operands are `True`. Since `y` is `False`, the result of `x and y` is `False`."
-        },
-        {
-          "id": 29,
-          "question": "What will this code output?",
-          "code": "num = 7\nprint(num >= 5)",
-          "options": {
-            "a": "False",
-            "b": "7",
-            "c": "True",
-            "d": "5"
-          },
-          "correct_answer": "c",
-          "explanation": "The expression `num >= 5` checks if `num` is greater than or equal to 5. Since `num` is 7, which is greater than 5, the output will be `True`."
-        },
-        {
-          "id": 30,
-          "question": "What will this code output?",
-          "code": "word = \"code\"\nprint(len(word))",
-          "options": {
-            "a": "5",
-            "b": "Error",
-            "c": "3",
-            "d": "4"
-          },
-          "correct_answer": "d",
-          "explanation": "The `len()` function returns the number of characters in the string. The string 'code' has 4 characters, so `len(word)` will return 4."
-        }
-      ]
+      "id": 3,
+      "question": "Which operator is used for exponentiation in Python?",
+      "code": null,
+      "options": [
+        "exp",
+        "^",
+        "pow",
+        "**"
+      ],
+      "correct_answer": 3,
+      "explanation": "In python, exponentiation is done using the double asterisk (**) operator."
+    },
+    {
+      "id": 4,
+      "question": "What is the correct way to check if two values are equal?",
+      "code": null,
+      "options": [
+        "!=",
+        "=",
+        "==",
+        "is"
+      ],
+      "correct_answer": 2,
+      "explanation": "In python, the comparison operator for equality is '=='. The single equals sign '=' is used for assignment."
+    },
+    {
+      "id": 5,
+      "question": "Which of the following is NOT a valid Python variable name?",
+      "code": null,
+      "options": [
+        "_variable",
+        "2variable",
+        "variable2",
+        "my_variable"
+      ],
+      "correct_answer": 1,
+      "explanation": "Variable names in Python cannot start with a number. They can contain letters, numbers, and underscores, but must not begin with a digit."
+    },
+    {
+      "id": 6,
+      "question": "What is the correct syntax for a multiline comment (docstring)?",
+      "code": null,
+      "options": [
+        "<!-- comment -->",
+        "### comment ###",
+        "// comment //",
+        "\"\"\"comment\"\"\""
+      ],
+      "correct_answer": 3,
+      "explanation": "In Python, multiline comments or docstrings are enclosed in triple quotes (\"\"\" or '''). This is often used for documentation purposes."
+    },
+    {
+      "id": 7,
+      "question": "Which data type would 3.14 be in Python?",
+      "code": null,
+      "options": [
+        "str",
+        "float",
+        "int",
+        "bool"
+      ],
+      "correct_answer": 1,
+      "explanation": "'3.14' is a floating-point number, which is represented as a float in Python. Integers are whole numbers without a decimal point, while strings are enclosed in quotes."
+    },
+    {
+      "id": 8,
+      "question": "What will `type(42)` return?",
+      "code": null,
+      "options": [
+        "<class 'float'>",
+        "42",
+        "<class 'int'>",
+        "<class 'str'>"
+      ],
+      "correct_answer": 2,
+      "explanation": "`type(42)` returns `<class 'int'>` because 42 is an integer in Python. The `type()` function returns the type of the object passed to it."
+    },
+    {
+      "id": 9,
+      "question": "Which assignment operator would you use to add 5 to a variable x?",
+      "code": null,
+      "options": [
+        "x = 5",
+        "x == 5",
+        "x += 5",
+        "x -= 5"
+      ],
+      "correct_answer": 2,
+      "explanation": "The `+=` operator adds the right operand to the left operand and assigns the result to the left operand. So `x += 5` is equivalent to `x = x + 5`."
+    },
+    {
+      "id": 10,
+      "question": "What is the result of '5' + '3' in Python?",
+      "code": null,
+      "options": [
+        "'53'",
+        "Error",
+        "8",
+        "53"
+      ],
+      "correct_answer": 0,
+      "explanation": "In Python, when you use the `+` operator with strings, it concatenates them. So '5' + '3' results in '53'. If you want to add numbers, you need to convert them to integers or floats first."
+    },
+    {
+      "id": 11,
+      "question": "Python is case-sensitive. (T/F)",
+      "code": null,
+      "options": [
+        "False",
+        "True",
+        "",
+        ""
+      ],
+      "correct_answer": 1,
+      "explanation": "In python, variable names and keywords are case-sensitive. For example, `Variable` and `variable` would be considered different identifiers."
+    },
+    {
+      "id": 12,
+      "question": "The `print()` function automatically adds a space between multiple arguments. (T/F)",
+      "code": null,
+      "options": [
+        "False",
+        "True",
+        "",
+        ""
+      ],
+      "correct_answer": 1,
+      "explanation": "The `print(*objects, sep=' ', end='\n', ...)` function in Python adds a space between multiple arguments by default. You can change this behavior using the `sep` parameter."
+    },
+    {
+      "id": 13,
+      "question": "5.0 and 5 are the same data type in Python. (T/F)",
+      "code": null,
+      "options": [
+        "True",
+        "False",
+        "",
+        ""
+      ],
+      "correct_answer": 1,
+      "explanation": "One is a float (5.0) and the other is an integer (5). They are different data types in Python. The float type can represent decimal numbers, while the int type represents whole numbers."
+    },
+    {
+      "id": 14,
+      "question": "You can use single or double quotes to create strings in Python. (T/F)",
+      "code": null,
+      "options": [
+        "False",
+        "True",
+        "",
+        ""
+      ],
+      "correct_answer": 1,
+      "explanation": "Both single quotes (' ') and double quotes (\" \") can be used to create strings in Python. They are interchangeable, allowing for flexibility in string creation."
+    },
+    {
+      "id": 15,
+      "question": "Indentation is optional in Python. (T/F)",
+      "code": null,
+      "options": [
+        "True",
+        "False",
+        "",
+        ""
+      ],
+      "correct_answer": 1,
+      "explanation": "Indentation is not optional in Python. It is used to define code blocks, such as those for functions, loops, and conditionals. Incorrect indentation will lead to syntax errors."
+    },
+    {
+      "id": 16,
+      "question": "Python uses curly braces {} to define code blocks. (T/F)",
+      "code": null,
+      "options": [
+        "True",
+        "False",
+        "",
+        ""
+      ],
+      "correct_answer": 1,
+      "explanation": "In python, indentation is used to define code blocks, not curly braces. Curly braces are used for sets, dictionaries and in f-strings for formatting."
+    },
+    {
+      "id": 17,
+      "question": "Variable names can start with numbers in Python. (T/F)",
+      "code": null,
+      "options": [
+        "True",
+        "False",
+        "",
+        ""
+      ],
+      "correct_answer": 1,
+      "explanation": "In python, using numbers at the beginning of variable names is not allowed. Variable names must start with a letter (a-z, A-Z) or an underscore (_). They can contain letters, numbers, and underscores, but cannot start with a number."
+    },
+    {
+      "id": 18,
+      "question": "The `help()` function can be used to get documentation about Python objects. (T/F)",
+      "code": null,
+      "options": [
+        "False",
+        "True",
+        "",
+        ""
+      ],
+      "correct_answer": 1,
+      "explanation": "The `help()` function in Python provides access to the documentation of modules, functions, classes, and other objects. It is a built-in function that can be very useful for understanding how to use different parts of Python."
+    },
+    {
+      "id": 19,
+      "question": "Python is a dynamically typed language. (T/F)",
+      "code": null,
+      "options": [
+        "True",
+        "False",
+        "",
+        ""
+      ],
+      "correct_answer": 0,
+      "explanation": "In python, types are determined at runtime, meaning you do not need to declare the type of a variable when you create it. This allows for more flexibility but can also lead to runtime errors if types are not handled correctly. Type hinting is available in Python 3.5 and later, but it is optional and does not enforce type checking at runtime."
+    },
+    {
+      "id": 20,
+      "question": "The `+=` operator can only be used with numbers. (T/F)",
+      "code": null,
+      "options": [
+        "False",
+        "True",
+        "",
+        ""
+      ],
+      "correct_answer": 0,
+      "explanation": "It can also be used with strings and lists. For example, `x += 1` adds 1 to `x`, while `s += 'a'` appends 'a' to the string `s`, and `lst += [4]` appends 4 to the list `lst`. The `+=` operator modifies the object in place, which can be more efficient than creating a new object."
+    },
+    {
+      "id": 21,
+      "question": "What will this code output?",
+      "code": "x = 5\ny = 2\nprint(x % y)",
+      "options": [
+        "2.5",
+        "2",
+        "1",
+        "0"
+      ],
+      "correct_answer": 2,
+      "explanation": "1"
+    },
+    {
+      "id": 22,
+      "question": "What will this code output?",
+      "code": "name = \"Python\"\nprint(f\"Hello, {name}!\")",
+      "options": [
+        "Hello, {name}!",
+        "Hello, Python!",
+        "Error",
+        "Hello, name!"
+      ],
+      "correct_answer": 1,
+      "explanation": "Using an f-string, the variable `name` is evaluated and replaced with its value, resulting in 'Hello, Python!'."
+    },
+    {
+      "id": 23,
+      "question": "What will this code output?",
+      "code": "result = (5 > 3) and (2 < 1)\nprint(result)",
+      "options": [
+        "False",
+        "Error",
+        "None",
+        "True"
+      ],
+      "correct_answer": 0,
+      "explanation": "Evaluating the expression `(5 > 3)` returns `True`, but `(2 < 1)` returns `False`. The `and` operator requires both conditions to be `True` for the result to be `True`, so the final result is `False`."
+    },
+    {
+      "id": 24,
+      "question": "What will this code output?",
+      "code": "x = 10\nx += 5\nprint(x)",
+      "options": [
+        "15",
+        "Error",
+        "10",
+        "5"
+      ],
+      "correct_answer": 0,
+      "explanation": "The `+=` operator adds the right operand to the left operand and assigns the result to the left operand. So `x += 5` is equivalent to `x = x + 5`."
+    },
+    {
+      "id": 25,
+      "question": "What will this code output?",
+      "code": "print(\"Hello\", \"World\", sep=\"-\")",
+      "options": [
+        "Hello - World",
+        "HelloWorld",
+        "Hello-World",
+        "Hello World"
+      ],
+      "correct_answer": 2,
+      "explanation": "Modifying the `sep` parameter in the `print()` function changes the separator between multiple arguments. By default, it is a space, but here it is set to a hyphen ('-'). Therefore, the output will be 'Hello-World'."
+    },
+    {
+      "id": 26,
+      "question": "What will this code output?",
+      "code": "a = 3\nb = 2\nprint(a ** b)",
+      "options": [
+        "6",
+        "9",
+        "5",
+        "8"
+      ],
+      "correct_answer": 1,
+      "explanation": "The `**` operator is used for exponentiation in Python. So `3 ** 2` means 3 raised to the power of 2, which equals 9."
+    },
+    {
+      "id": 27,
+      "question": "What will this code output?",
+      "code": "text = \"Python\"\nprint(text[0])",
+      "options": [
+        "P",
+        "Error",
+        "y",
+        "0"
+      ],
+      "correct_answer": 0,
+      "explanation": "The first character of the string 'Python' is 'P'. In Python, string indexing starts at 0, so `text[0]` accesses the first character."
+    },
+    {
+      "id": 28,
+      "question": "What will this code output?",
+      "code": "x = True\ny = False\nprint(x and y)",
+      "options": [
+        "True",
+        "Error",
+        "None",
+        "False"
+      ],
+      "correct_answer": 3,
+      "explanation": "The comparison operator and returns `True` only if both operands are `True`. Since `y` is `False`, the result of `x and y` is `False`."
+    },
+    {
+      "id": 29,
+      "question": "What will this code output?",
+      "code": "num = 7\nprint(num >= 5)",
+      "options": [
+        "False",
+        "7",
+        "True",
+        "5"
+      ],
+      "correct_answer": 2,
+      "explanation": "The expression `num >= 5` checks if `num` is greater than or equal to 5. Since `num` is 7, which is greater than 5, the output will be `True`."
+    },
+    {
+      "id": 30,
+      "question": "What will this code output?",
+      "code": "word = \"code\"\nprint(len(word))",
+      "options": [
+        "5",
+        "Error",
+        "3",
+        "4"
+      ],
+      "correct_answer": 3,
+      "explanation": "The `len()` function returns the number of characters in the string. The string 'code' has 4 characters, so `len(word)` will return 4."
     }
   ]
 }

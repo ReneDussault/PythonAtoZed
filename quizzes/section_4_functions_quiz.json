@@ -1,395 +1,376 @@
 {
-  "quiz_title": "Section 4: Functions Quiz",
-  "time_limit": "30 minutes",
-  "total_points": 30,
-  "sections": [
+  "title": "Section 4: Functions Quiz",
+  "description": "Comprehensive quiz covering section 4: functions",
+  "questions": [
     {
-      "section_name": "Multiple Choice Questions",
-      "points": 15,
-      "questions": [
-        {
-          "id": 1,
-          "question": "Which keyword is used to define a function in Python?",
-          "options": {
-            "a": "define",
-            "b": "func",
-            "c": "def",
-            "d": "function"
-          },
-          "correct_answer": "c",
-          "explanation": "The 'def' keyword is used to define a function in Python. This is shown in the theory with examples like 'def example_function():'. The syntax is 'def function_name():' followed by the function body."
-        },
-        {
-          "id": 2,
-          "question": "What does the `return` statement do?",
-          "options": {
-            "a": "Prints a value",
-            "b": "Creates a variable",
-            "c": "Ends function execution and sends back a value",
-            "d": "Starts a function"
-          },
-          "correct_answer": "c",
-          "explanation": "The return statement ends function execution and sends the specified value back to where the function was called. As explained in the theory: 'The return statement allows a function to send back a value to the caller.'"
-        },
-        {
-          "id": 3,
-          "question": "What happens if a function doesn't have a return statement?",
-          "options": {
-            "a": "Returns 0",
-            "b": "Error occurs",
-            "c": "Returns None",
-            "d": "Returns empty string"
-          },
-          "correct_answer": "c",
-          "explanation": "If a function doesn't have a return statement, Python automatically returns None. This is the default behavior for functions that don't explicitly return a value."
-        },
-        {
-          "id": 4,
-          "question": "Which is the correct syntax for a lambda function that adds two numbers?",
-          "options": {
-            "a": "lambda(x, y): x + y",
-            "b": "lambda x + y",
-            "c": "lambda x, y: x + y",
-            "d": "def lambda x, y: x + y"
-          },
-          "correct_answer": "c",
-          "explanation": "The correct syntax for a lambda function is 'lambda parameters: expression'. The theory shows this exact example: 'add_lambda = lambda x, y: x + y'. Lambda functions are anonymous functions defined with the lambda keyword."
-        },
-        {
-          "id": 5,
-          "question": "What is the main advantage of using functions?",
-          "options": {
-            "a": "Better graphics",
-            "b": "Less memory usage",
-            "c": "Code reusability",
-            "d": "Faster execution"
-          },
-          "correct_answer": "c",
-          "explanation": "The main advantage of functions is code reusability. Functions allow you to write code once and use it multiple times, making your programs more modular and easier to maintain."
-        },
-        {
-          "id": 6,
-          "question": "How do you call a function named 'greet' with no parameters?",
-          "options": {
-            "a": "greet[]",
-            "b": "greet()",
-            "c": "greet",
-            "d": "call greet"
-          },
-          "correct_answer": "b",
-          "explanation": "To call a function, you use the function name followed by parentheses. Even if there are no parameters, the parentheses are required. The theory shows this with 'example_function()' calls."
-        },
-        {
-          "id": 7,
-          "question": "What are the values passed to a function called?",
-          "options": {
-            "a": "Returns",
-            "b": "Variables",
-            "c": "Parameters",
-            "d": "Arguments"
-          },
-          "correct_answer": "d",
-          "explanation": "Values passed when calling a function are 'arguments', while placeholders in the function definition are 'parameters'."
-        },
-        {
-          "id": 8,
-          "question": "What are lambda functions also known as?",
-          "options": {
-            "a": "Method functions",
-            "b": "Class functions",
-            "c": "Named functions",
-            "d": "Anonymous functions"
-          },
-          "correct_answer": "d",
-          "explanation": "Lambda functions are also known as anonymous functions because they don't have a name. The theory states: 'A lambda function is an anonymous function defined with the lambda keyword.'"
-        },
-        {
-          "id": 9,
-          "question": "Which statement about lambda functions is correct?",
-          "options": {
-            "a": "They must have a return statement",
-            "b": "They can have multiple expressions",
-            "c": "They cannot take arguments",
-            "d": "They can only have one expression"
-          },
-          "correct_answer": "d",
-          "explanation": "Lambda functions can only have one expression. The theory explains: 'It can take any number of arguments but can only have one expression.' They automatically return the result of that expression."
-        },
-        {
-          "id": 10,
-          "question": "In the function definition 'def greet(name):', what is 'name'?",
-          "options": {
-            "a": "A parameter",
-            "b": "A variable",
-            "c": "A return value",
-            "d": "An argument"
-          },
-          "correct_answer": "a",
-          "explanation": "In the function definition, 'name' is a parameter. Parameters are placeholders in the function definition that will receive values (arguments) when the function is called."
-        },
-        {
-          "id": 11,
-          "question": "What is a docstring?",
-          "options": {
-            "a": "A return statement",
-            "b": "A function parameter",
-            "c": "A multiline comment that documents a function",
-            "d": "A type of string variable"
-          },
-          "correct_answer": "c",
-          "explanation": "A docstring is a multiline comment that documents a function. The theory shows this in the example function with triple quotes explaining what the function does. It's accessed with help() or __doc__."
-        },
-        {
-          "id": 12,
-          "question": "How many expressions can a lambda function contain?",
-          "options": {
-            "a": "Two",
-            "b": "One",
-            "c": "Unlimited",
-            "d": "None"
-          },
-          "correct_answer": "b",
-          "explanation": "A lambda function can contain only one expression. The theory clearly states: 'It can take any number of arguments but can only have one expression.' This is a key limitation of lambda functions."
-        },
-        {
-          "id": 13,
-          "question": "What happens when you call a function that prints but doesn't return anything?",
-          "options": {
-            "a": "It returns the printed value",
-            "b": "It causes an error",
-            "c": "It returns None",
-            "d": "It returns an empty string"
-          },
-          "correct_answer": "c",
-          "explanation": "When a function prints but doesn't have a return statement, it returns None. This is demonstrated in the theory where functions without explicit return statements automatically return None."
-        },
-        {
-          "id": 14,
-          "question": "What keyword is used to define a lambda function?",
-          "options": {
-            "a": "def",
-            "b": "anonymous",
-            "c": "lambda",
-            "d": "function"
-          },
-          "correct_answer": "c",
-          "explanation": "The 'lambda' keyword is used to define lambda functions. The theory shows: 'add_lambda = lambda x, y: x + y' and explains that lambda functions are defined with the lambda keyword."
-        },
-        {
-          "id": 15,
-          "question": "Which describes functions best?",
-          "options": {
-            "a": "Variables that store values",
-            "b": "Loops that repeat code",
-            "c": "Blocks of reusable code that perform specific tasks",
-            "d": "Conditions that check values"
-          },
-          "correct_answer": "c",
-          "explanation": "Functions are blocks of reusable code that perform specific tasks. The theory demonstrates this by showing how functions can be defined once and called multiple times to perform the same operation."
-        }
-      ]
+      "id": 1,
+      "question": "Which keyword is used to define a function in Python?",
+      "options": [
+        "define",
+        "func",
+        "def",
+        "function"
+      ],
+      "correct_answer": 2,
+      "explanation": "The 'def' keyword is used to define a function in Python. This is shown in the theory with examples like 'def example_function():'. The syntax is 'def function_name():' followed by the function body."
     },
     {
-      "section_name": "Code Analysis Questions",
-      "points": 10,
-      "questions": [
-        {
-          "id": 16,
-          "question": "What will this function return?",
-          "code": "def mystery(x):\n    return x * 2\n\nresult = mystery(5)",
-          "options": {
-            "a": "25",
-            "b": "Error",
-            "c": "10",
-            "d": "5"
-          },
-          "correct_answer": "c",
-          "explanation": "The function takes x=5 and returns x*2, which is 5*2=10. The return statement sends this value back to the caller, so result will be 10."
-        },
-        {
-          "id": 17,
-          "question": "What will this code output?",
-          "code": "def greet(name=\"World\"):\n    return f\"Hello, {name}!\"\n\nprint(greet())",
-          "options": {
-            "a": "Hello, name!",
-            "b": "Hello, !",
-            "c": "Error",
-            "d": "Hello, World!"
-          },
-          "correct_answer": "d",
-          "explanation": "The function has a default parameter value of 'World'. When called without arguments, it uses the default value, so it returns 'Hello, World!' which gets printed."
-        },
-        {
-          "id": 18,
-          "question": "What will this code output?",
-          "code": "def add(a, b):\n    print(a + b)\n\nresult = add(3, 4)\nprint(result)",
-          "options": {
-            "a": "None\\n7",
-            "b": "7\\n7",
-            "c": "7",
-            "d": "7\\nNone"
-          },
-          "correct_answer": "d",
-          "explanation": "The function prints 7 (3+4) but doesn't return anything, so it returns None by default. First 7 is printed by the function, then None is printed from the result variable."
-        },
-        {
-          "id": 19,
-          "question": "What will this lambda function return when called with (3, 4)?",
-          "code": "multiply = lambda x, y: x * y\nresult = multiply(3, 4)",
-          "options": {
-            "a": "Error",
-            "b": "12",
-            "c": "7",
-            "d": "34"
-          },
-          "correct_answer": "b",
-          "explanation": "The lambda function multiplies x and y. With arguments 3 and 4, it returns 3*4=12. Lambda functions automatically return the result of their expression."
-        },
-        {
-          "id": 20,
-          "question": "What will this code output?",
-          "code": "def example():\n    \"\"\"This is a docstring\"\"\"\n    return \"Hello\"\n\nprint(example())",
-          "options": {
-            "a": "None",
-            "b": "Hello",
-            "c": "Error",
-            "d": "This is a docstring"
-          },
-          "correct_answer": "b",
-          "explanation": "The function has a docstring (which is just documentation) and returns 'Hello'. When called, it returns 'Hello' which gets printed. The docstring doesn't affect the function's execution."
-        },
-        {
-          "id": 21,
-          "question": "What happens with this code?",
-          "code": "def test():\n    x = 5\n\nresult = test()\nprint(result)",
-          "options": {
-            "a": "Prints None",
-            "b": "Prints 5",
-            "c": "Prints x",
-            "d": "Error"
-          },
-          "correct_answer": "a",
-          "explanation": "The function assigns x=5 but doesn't return anything. Functions without a return statement automatically return None, so None gets printed."
-        },
-        {
-          "id": 22,
-          "question": "What will this code output?",
-          "code": "def calculate(x):\n    return x + 10\n\nprint(calculate(5))\nprint(calculate(3))",
-          "options": {
-            "a": "5\\n3",
-            "b": "15\\n13",
-            "c": "Error",
-            "d": "10\\n10"
-          },
-          "correct_answer": "b",
-          "explanation": "The function adds 10 to the input. First call: calculate(5) returns 5+10=15. Second call: calculate(3) returns 3+10=13. Both results are printed on separate lines."
-        },
-        {
-          "id": 23,
-          "question": "What does this lambda function do?",
-          "code": "square = lambda x: x * x\nprint(square(4))",
-          "options": {
-            "a": "Prints 4",
-            "b": "Prints 8",
-            "c": "Error",
-            "d": "Prints 16"
-          },
-          "correct_answer": "d",
-          "explanation": "The lambda function squares its input (x * x). When called with 4, it returns 4*4=16, which gets printed."
-        },
-        {
-          "id": 24,
-          "question": "What will this code output?",
-          "code": "def greet(name):\n    print(f\"Hello, {name}!\")\n\ngreet(\"Alice\")",
-          "options": {
-            "a": "Error",
-            "b": "Hello, Alice!",
-            "c": "Alice",
-            "d": "name"
-          },
-          "correct_answer": "b",
-          "explanation": "The function takes the parameter 'name' with value 'Alice' and prints it using an f-string, resulting in 'Hello, Alice!' being printed."
-        },
-        {
-          "id": 25,
-          "question": "What will this code output?",
-          "code": "def add_numbers(a, b):\n    result = a + b\n    return result\n\nprint(add_numbers(2, 3))",
-          "options": {
-            "a": "2, 3",
-            "b": "result",
-            "c": "5",
-            "d": "a + b"
-          },
-          "correct_answer": "c",
-          "explanation": "The function adds the two parameters (2+3=5) stores it in result, and returns it. The returned value 5 is then printed."
-        }
-      ]
+      "id": 2,
+      "question": "What does the `return` statement do?",
+      "options": [
+        "Prints a value",
+        "Creates a variable",
+        "Ends function execution and sends back a value",
+        "Starts a function"
+      ],
+      "correct_answer": 2,
+      "explanation": "The return statement ends function execution and sends the specified value back to where the function was called. As explained in the theory: 'The return statement allows a function to send back a value to the caller.'"
     },
     {
-      "section_name": "Advanced Function Concepts",
-      "points": 5,
-      "questions": [
-        {
-          "id": 26,
-          "question": "What is the purpose of the `help()` function when used with user-defined functions?",
-          "options": {
-            "a": "To delete the function",
-            "b": "To display the function's docstring and information",
-            "c": "To copy the function",
-            "d": "To execute the function"
-          },
-          "correct_answer": "b",
-          "explanation": "The help() function displays documentation about the function, including its docstring. The theory shows this with help(example) displaying the function's docstring and signature information."
-        },
-        {
-          "id": 27,
-          "question": "How are lambda functions typically used?",
-          "options": {
-            "a": "For short, throwaway functions",
-            "b": "To replace all regular functions",
-            "c": "For complex, multi-line operations",
-            "d": "Only for mathematical operations"
-          },
-          "correct_answer": "a",
-          "explanation": "Lambda functions are typically used for short, throwaway functions. The theory states: 'Lambda functions are often used for short, throwaway functions that are not needed elsewhere in the code.'"
-        },
-        {
-          "id": 28,
-          "question": "What makes lambda functions similar to list comprehensions?",
-          "options": {
-            "a": "They both use the lambda keyword",
-            "b": "They are both one-liners that provide concise syntax",
-            "c": "They both create lists",
-            "d": "They both use square brackets"
-          },
-          "correct_answer": "b",
-          "explanation": "Both lambda functions and list comprehensions are concise, one-liner syntax features. The theory mentions: 'It's a slick one-liner just like list comprehensions.'"
-        },
-        {
-          "id": 29,
-          "question": "What happens when you access a function's `__doc__` attribute?",
-          "options": {
-            "a": "It returns the function's docstring",
-            "b": "It returns the function's parameters",
-            "c": "It calls the function",
-            "d": "It returns the function's code"
-          },
-          "correct_answer": "a",
-          "explanation": "The __doc__ attribute returns the function's docstring. The theory demonstrates this with 'print(example.__doc__)' which prints the docstring of the function."
-        },
-        {
-          "id": 30,
-          "question": "According to the theory, what is the relationship between function definition and function call?",
-          "options": {
-            "a": "Call creates the function, definition executes it",
-            "b": "Definition creates the function, call executes it",
-            "c": "Both happen automatically",
-            "d": "They are the same thing"
-          },
-          "correct_answer": "b",
-          "explanation": "Function definition (using 'def') creates the function, while function call (using parentheses) executes it. The theory shows this pattern throughout section 4 with examples like defining greet() and then calling greet('Alice')."
-        }
-      ]
+      "id": 3,
+      "question": "What happens if a function doesn't have a return statement?",
+      "options": [
+        "Returns 0",
+        "Error occurs",
+        "Returns None",
+        "Returns empty string"
+      ],
+      "correct_answer": 2,
+      "explanation": "If a function doesn't have a return statement, Python automatically returns None. This is the default behavior for functions that don't explicitly return a value."
+    },
+    {
+      "id": 4,
+      "question": "Which is the correct syntax for a lambda function that adds two numbers?",
+      "options": [
+        "lambda(x, y): x + y",
+        "lambda x + y",
+        "lambda x, y: x + y",
+        "def lambda x, y: x + y"
+      ],
+      "correct_answer": 2,
+      "explanation": "The correct syntax for a lambda function is 'lambda parameters: expression'. The theory shows this exact example: 'add_lambda = lambda x, y: x + y'. Lambda functions are anonymous functions defined with the lambda keyword."
+    },
+    {
+      "id": 5,
+      "question": "What is the main advantage of using functions?",
+      "options": [
+        "Better graphics",
+        "Less memory usage",
+        "Code reusability",
+        "Faster execution"
+      ],
+      "correct_answer": 2,
+      "explanation": "The main advantage of functions is code reusability. Functions allow you to write code once and use it multiple times, making your programs more modular and easier to maintain."
+    },
+    {
+      "id": 6,
+      "question": "How do you call a function named 'greet' with no parameters?",
+      "options": [
+        "greet[]",
+        "greet()",
+        "greet",
+        "call greet"
+      ],
+      "correct_answer": 1,
+      "explanation": "To call a function, you use the function name followed by parentheses. Even if there are no parameters, the parentheses are required. The theory shows this with 'example_function()' calls."
+    },
+    {
+      "id": 7,
+      "question": "What are the values passed to a function called?",
+      "options": [
+        "Returns",
+        "Variables",
+        "Parameters",
+        "Arguments"
+      ],
+      "correct_answer": 3,
+      "explanation": "Values passed when calling a function are 'arguments', while placeholders in the function definition are 'parameters'."
+    },
+    {
+      "id": 8,
+      "question": "What are lambda functions also known as?",
+      "options": [
+        "Method functions",
+        "Class functions",
+        "Named functions",
+        "Anonymous functions"
+      ],
+      "correct_answer": 3,
+      "explanation": "Lambda functions are also known as anonymous functions because they don't have a name. The theory states: 'A lambda function is an anonymous function defined with the lambda keyword.'"
+    },
+    {
+      "id": 9,
+      "question": "Which statement about lambda functions is correct?",
+      "options": [
+        "They must have a return statement",
+        "They can have multiple expressions",
+        "They cannot take arguments",
+        "They can only have one expression"
+      ],
+      "correct_answer": 3,
+      "explanation": "Lambda functions can only have one expression. The theory explains: 'It can take any number of arguments but can only have one expression.' They automatically return the result of that expression."
+    },
+    {
+      "id": 10,
+      "question": "In the function definition 'def greet(name):', what is 'name'?",
+      "options": [
+        "A parameter",
+        "A variable",
+        "A return value",
+        "An argument"
+      ],
+      "correct_answer": 0,
+      "explanation": "In the function definition, 'name' is a parameter. Parameters are placeholders in the function definition that will receive values (arguments) when the function is called."
+    },
+    {
+      "id": 11,
+      "question": "What is a docstring?",
+      "options": [
+        "A return statement",
+        "A function parameter",
+        "A multiline comment that documents a function",
+        "A type of string variable"
+      ],
+      "correct_answer": 2,
+      "explanation": "A docstring is a multiline comment that documents a function. The theory shows this in the example function with triple quotes explaining what the function does. It's accessed with help() or __doc__."
+    },
+    {
+      "id": 12,
+      "question": "How many expressions can a lambda function contain?",
+      "options": [
+        "Two",
+        "One",
+        "Unlimited",
+        "None"
+      ],
+      "correct_answer": 1,
+      "explanation": "A lambda function can contain only one expression. The theory clearly states: 'It can take any number of arguments but can only have one expression.' This is a key limitation of lambda functions."
+    },
+    {
+      "id": 13,
+      "question": "What happens when you call a function that prints but doesn't return anything?",
+      "options": [
+        "It returns the printed value",
+        "It causes an error",
+        "It returns None",
+        "It returns an empty string"
+      ],
+      "correct_answer": 2,
+      "explanation": "When a function prints but doesn't have a return statement, it returns None. This is demonstrated in the theory where functions without explicit return statements automatically return None."
+    },
+    {
+      "id": 14,
+      "question": "What keyword is used to define a lambda function?",
+      "options": [
+        "def",
+        "anonymous",
+        "lambda",
+        "function"
+      ],
+      "correct_answer": 2,
+      "explanation": "The 'lambda' keyword is used to define lambda functions. The theory shows: 'add_lambda = lambda x, y: x + y' and explains that lambda functions are defined with the lambda keyword."
+    },
+    {
+      "id": 15,
+      "question": "Which describes functions best?",
+      "options": [
+        "Variables that store values",
+        "Loops that repeat code",
+        "Blocks of reusable code that perform specific tasks",
+        "Conditions that check values"
+      ],
+      "correct_answer": 2,
+      "explanation": "Functions are blocks of reusable code that perform specific tasks. The theory demonstrates this by showing how functions can be defined once and called multiple times to perform the same operation."
+    },
+    {
+      "id": 16,
+      "question": "What will this function return?",
+      "code": "def mystery(x):\n    return x * 2\n\nresult = mystery(5)",
+      "options": [
+        "25",
+        "Error",
+        "10",
+        "5"
+      ],
+      "correct_answer": 2,
+      "explanation": "The function takes x=5 and returns x*2, which is 5*2=10. The return statement sends this value back to the caller, so result will be 10."
+    },
+    {
+      "id": 17,
+      "question": "What will this code output?",
+      "code": "def greet(name=\"World\"):\n    return f\"Hello, {name}!\"\n\nprint(greet())",
+      "options": [
+        "Hello, name!",
+        "Hello, !",
+        "Error",
+        "Hello, World!"
+      ],
+      "correct_answer": 3,
+      "explanation": "The function has a default parameter value of 'World'. When called without arguments, it uses the default value, so it returns 'Hello, World!' which gets printed."
+    },
+    {
+      "id": 18,
+      "question": "What will this code output?",
+      "code": "def add(a, b):\n    print(a + b)\n\nresult = add(3, 4)\nprint(result)",
+      "options": [
+        "None\\n7",
+        "7\\n7",
+        "7",
+        "7\\nNone"
+      ],
+      "correct_answer": 3,
+      "explanation": "The function prints 7 (3+4) but doesn't return anything, so it returns None by default. First 7 is printed by the function, then None is printed from the result variable."
+    },
+    {
+      "id": 19,
+      "question": "What will this lambda function return when called with (3, 4)?",
+      "code": "multiply = lambda x, y: x * y\nresult = multiply(3, 4)",
+      "options": [
+        "Error",
+        "12",
+        "7",
+        "34"
+      ],
+      "correct_answer": 1,
+      "explanation": "The lambda function multiplies x and y. With arguments 3 and 4, it returns 3*4=12. Lambda functions automatically return the result of their expression."
+    },
+    {
+      "id": 20,
+      "question": "What will this code output?",
+      "code": "def example():\n    \"\"\"This is a docstring\"\"\"\n    return \"Hello\"\n\nprint(example())",
+      "options": [
+        "None",
+        "Hello",
+        "Error",
+        "This is a docstring"
+      ],
+      "correct_answer": 1,
+      "explanation": "The function has a docstring (which is just documentation) and returns 'Hello'. When called, it returns 'Hello' which gets printed. The docstring doesn't affect the function's execution."
+    },
+    {
+      "id": 21,
+      "question": "What happens with this code?",
+      "code": "def test():\n    x = 5\n\nresult = test()\nprint(result)",
+      "options": [
+        "Prints None",
+        "Prints 5",
+        "Prints x",
+        "Error"
+      ],
+      "correct_answer": 0,
+      "explanation": "The function assigns x=5 but doesn't return anything. Functions without a return statement automatically return None, so None gets printed."
+    },
+    {
+      "id": 22,
+      "question": "What will this code output?",
+      "code": "def calculate(x):\n    return x + 10\n\nprint(calculate(5))\nprint(calculate(3))",
+      "options": [
+        "5\\n3",
+        "15\\n13",
+        "Error",
+        "10\\n10"
+      ],
+      "correct_answer": 1,
+      "explanation": "The function adds 10 to the input. First call: calculate(5) returns 5+10=15. Second call: calculate(3) returns 3+10=13. Both results are printed on separate lines."
+    },
+    {
+      "id": 23,
+      "question": "What does this lambda function do?",
+      "code": "square = lambda x: x * x\nprint(square(4))",
+      "options": [
+        "Prints 4",
+        "Prints 8",
+        "Error",
+        "Prints 16"
+      ],
+      "correct_answer": 3,
+      "explanation": "The lambda function squares its input (x * x). When called with 4, it returns 4*4=16, which gets printed."
+    },
+    {
+      "id": 24,
+      "question": "What will this code output?",
+      "code": "def greet(name):\n    print(f\"Hello, {name}!\")\n\ngreet(\"Alice\")",
+      "options": [
+        "Error",
+        "Hello, Alice!",
+        "Alice",
+        "name"
+      ],
+      "correct_answer": 1,
+      "explanation": "The function takes the parameter 'name' with value 'Alice' and prints it using an f-string, resulting in 'Hello, Alice!' being printed."
+    },
+    {
+      "id": 25,
+      "question": "What will this code output?",
+      "code": "def add_numbers(a, b):\n    result = a + b\n    return result\n\nprint(add_numbers(2, 3))",
+      "options": [
+        "2, 3",
+        "result",
+        "5",
+        "a + b"
+      ],
+      "correct_answer": 2,
+      "explanation": "The function adds the two parameters (2+3=5) stores it in result, and returns it. The returned value 5 is then printed."
+    },
+    {
+      "id": 26,
+      "question": "What is the purpose of the `help()` function when used with user-defined functions?",
+      "options": [
+        "To delete the function",
+        "To display the function's docstring and information",
+        "To copy the function",
+        "To execute the function"
+      ],
+      "correct_answer": 1,
+      "explanation": "The help() function displays documentation about the function, including its docstring. The theory shows this with help(example) displaying the function's docstring and signature information."
+    },
+    {
+      "id": 27,
+      "question": "How are lambda functions typically used?",
+      "options": [
+        "For short, throwaway functions",
+        "To replace all regular functions",
+        "For complex, multi-line operations",
+        "Only for mathematical operations"
+      ],
+      "correct_answer": 0,
+      "explanation": "Lambda functions are typically used for short, throwaway functions. The theory states: 'Lambda functions are often used for short, throwaway functions that are not needed elsewhere in the code.'"
+    },
+    {
+      "id": 28,
+      "question": "What makes lambda functions similar to list comprehensions?",
+      "options": [
+        "They both use the lambda keyword",
+        "They are both one-liners that provide concise syntax",
+        "They both create lists",
+        "They both use square brackets"
+      ],
+      "correct_answer": 1,
+      "explanation": "Both lambda functions and list comprehensions are concise, one-liner syntax features. The theory mentions: 'It's a slick one-liner just like list comprehensions.'"
+    },
+    {
+      "id": 29,
+      "question": "What happens when you access a function's `__doc__` attribute?",
+      "options": [
+        "It returns the function's docstring",
+        "It returns the function's parameters",
+        "It calls the function",
+        "It returns the function's code"
+      ],
+      "correct_answer": 0,
+      "explanation": "The __doc__ attribute returns the function's docstring. The theory demonstrates this with 'print(example.__doc__)' which prints the docstring of the function."
+    },
+    {
+      "id": 30,
+      "question": "According to the theory, what is the relationship between function definition and function call?",
+      "options": [
+        "Call creates the function, definition executes it",
+        "Definition creates the function, call executes it",
+        "Both happen automatically",
+        "They are the same thing"
+      ],
+      "correct_answer": 1,
+      "explanation": "Function definition (using 'def') creates the function, while function call (using parentheses) executes it. The theory shows this pattern throughout section 4 with examples like defining greet() and then calling greet('Alice')."
     }
   ]
 }
