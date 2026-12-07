@@ -268,12 +268,12 @@ def create_quiz_mode_selector(section_name, file_path):
 
 
 SECTION_QUIZZES = {
-    "1": ("./section1_basic_syntax_quiz.json", "Section 1: Basic Syntax Quiz"),
-    "2": ("./section2_data_structures_quiz.json", "Section 2: Data Structures Quiz"),
-    "3": ("./section3_flow_control_quiz.json", "Section 3: Flow Control Quiz"),
-    "4": ("./section4_functions_quiz.json", "Section 4: Functions Quiz"),
-    "5": ("./section5_oop_quiz.json", "Section 5: Object-Oriented Programming Quiz"),
-    "6": ("./section6_modules_libraries_quiz.json", "Section 6: Modules and Libraries Quiz"),
+    "1": ("./section_1_basic_syntax_quiz.json", "Section 1: Basic Syntax Quiz"),
+    "2": ("./section_2_data_structures_quiz.json", "Section 2: Data Structures Quiz"),
+    "3": ("./section_3_flow_control_quiz.json", "Section 3: Flow Control Quiz"),
+    "4": ("./section_4_functions_quiz.json", "Section 4: Functions Quiz"),
+    "5": ("./section_5_oop_quiz.json", "Section 5: Object-Oriented Programming Quiz"),
+    "6": ("./section_6_modules_libraries_quiz.json", "Section 6: Modules and Libraries Quiz"),
 }
 
 
