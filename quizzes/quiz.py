@@ -359,12 +359,12 @@ def final_quiz():
     
     # Define section files and names
     sections = [
-        ("./section1_basic_syntax_quiz.json", "Basic Syntax"),
-        ("./section2_data_structures_quiz.json", "Data Structures"),
-        ("./section3_flow_control_quiz.json", "Flow Control"),
-        ("./section4_functions_quiz.json", "Functions"),
-        ("./section5_oop_quiz.json", "Object-Oriented Programming"),
-        ("./section6_modules_libraries_quiz.json", "Modules & Libraries")
+        ("./section_1_basic_syntax_quiz.json", "Basic Syntax"),
+        ("./section_2_data_structures_quiz.json", "Data Structures"),
+        ("./section_3_flow_control_quiz.json", "Flow Control"),
+        ("./section_4_functions_quiz.json", "Functions"),
+        ("./section_5_oop_quiz.json", "Object-Oriented Programming"),
+        ("./section_6_modules_libraries_quiz.json", "Modules & Libraries")
     ]
     
     mode_configs = {
